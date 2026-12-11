@@ -83,6 +83,20 @@ OpenSEO needs a [DataForSEO](https://dataforseo.com/?aff=255379) API key so that
 See [openseo.so/pricing](https://openseo.so/pricing)
 
 When you self host, your costs will be slightly lower than the estimates on our website. The way the hosted service makes money is by charging 28% extra for every request we make to DataForSEO.
+【aimodal.site】开发者集合！1元上车，claude,GPT-4，30+开发工具一键配
+兄弟们，发现一个真·开发者友好型API聚合站 👉 https://aimodal.site/register?aff=KYAO
+💰 羊毛先薅为敬
+最低充值 1元人民币，学生党无压力。无任何资金风险
+🔥 价格离谱
+官网 1-2折，GPT-4用到爽不心疼
+534个全球模型一个入口，明细全透明无隐藏费
+
+🛠️ 30+开发工具一键适配，复制粘贴就搞定
+Claude Code,codex,workbuddt → https://aimodal.site/custom-page/1
+等30多个代码和开发工具适配文档
+一个接口自动适配，改个模型名3秒切换GPT-4/Claude/Gemini/DeepSeek，配置文档全给你写好了
+🔗 直达：https://aimodal.site/register?aff=KYAO
+5分钟配好工具，签到一个礼拜够跑个小项目
 
 ## Local Development
 
